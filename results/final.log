@@ -1,0 +1,3 @@
+MCP stats: {"requests": 398, "server_calls": 398, "cache_hits": 0, "inflight_joins": 0, "retries": 0, "failures": {}}
+Fallback cases: 0 []
+Recorded in results\runs.csv (note: final)

@@ -1,0 +1,5 @@
+MCP stats: {"requests": 395, "server_calls": 484, "cache_hits": 0, "inflight_joins": 0, "retries": 89, "failures": {"transient": 2}}
+Fallback cases: 2 ['L3A_MOCK_063', 'L3A_MOCK_073']
+Recorded in results\runs.csv (note: fault=0.2)
+FALLBACK L3A_MOCK_063: get_policy [transient] after 3 attempt(s): MCP tool get_policy failed: Error executing tool get_policy: 503 service unavailable, try again
+FALLBACK L3A_MOCK_073: get_order [transient] after 3 attempt(s): MCP tool get_order failed: Error executing tool get_order: 503 service unavailable, try again

@@ -1,0 +1,8 @@
+Python: 3.14.10
+Platform: Windows-11-10.0.26300-SP0
+day24-l3a-student-agent==0.1.0
+mcp==2.3.0
+httpx2==2.18.1
+jsonschema==4.26.0
+python-dotenv==1.2.4
+pytest==8.4.2
